@@ -6,6 +6,7 @@ Deze maakten we naar inspiratie van het college. Samen met Tessa, Michelle, nade
 
 <img width="500" alt="Screenshot 2022-09-21 at 12 06 56" src="https://user-images.githubusercontent.com/89298385/190491486-4b2df5cc-8500-47d9-a66c-2bb9bd4fb4c7.png">
 
+Stel persoonlijke doelen op. Dit kan gaan om over kennis (je wilt iets leren), vaardigheden (je wilt iets kunnen) of houding/gedrag (je wilt iets doen).2.Geef jouw verwachtingen aan. Wilje3xper week een standup? Wil je in de SAR werken? Wil je thuis werken? Waar ben jij bij gebaat.. Inwelkeomstandigheidwerkjijhetprettigst?
 
 
 [Anlysefase](https://github.com/Stefan-Espant/your-tribe-squad-page/wiki/Index#analyseren)
