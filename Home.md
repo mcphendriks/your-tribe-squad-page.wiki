@@ -6,7 +6,7 @@ Squadpage, is een overzichtspagina voor Squad C. De webpagina is een carousel in
 * Deze pagina is gebouwd door Team Testmilu (Team TEssa, STefan, MIchelle & LUuk).
 
 `Navigeer door de wiki!`
- - [Analyseren](https://github.com/mcphendriks/Profile-card-Michelle/wiki/Analyseren)
+ - [Analyseren](https://github.com/mcphendriks/your-tribe-squad-page/wiki/Analyseren)
  - [Ontwerpen](https://github.com/mcphendriks/Profile-card-Michelle/wiki/Ontwerpen)
  - [Bouwen](https://github.com/mcphendriks/Profile-card-Michelle/wiki/Bouwen)
  - [Integreren](https://github.com/mcphendriks/Profile-card-Michelle/wiki/Integreren)
