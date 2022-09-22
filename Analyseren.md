@@ -6,7 +6,10 @@ Deze maakten we naar inspiratie van het college. Samen met Tessa, Michelle, nade
 
 <img width="500" alt="Screenshot 2022-09-21 at 12 06 56" src="https://user-images.githubusercontent.com/89298385/190491486-4b2df5cc-8500-47d9-a66c-2bb9bd4fb4c7.png">
 
-Stel persoonlijke doelen op. Dit kan gaan om over kennis (je wilt iets leren), vaardigheden (je wilt iets kunnen) of houding/gedrag (je wilt iets doen).2.Geef jouw verwachtingen aan. Wilje3xper week een standup? Wil je in de SAR werken? Wil je thuis werken? Waar ben jij bij gebaat.. Inwelkeomstandigheidwerkjijhetprettigst?
+Voor het opstellen van het canvas, heb ik persoonlijke doelen opgesteld. Met dit project hoop ik dat de logica achter het coderen beter kan begrijpen, zoal, in welke structuur het is opgebouwd, welke elementen worden bij elkaar toegevoegd zodat de transformatie goed verloopt. Daarnaast wil ik graag beter worden in timemanagement, doordat ik te optimistische ben, kan dit in de weg staan. Het leren niet blijven hangen in het visuele, perfectionisme, hierdoor kan het zijn dat mijn deadlines niet behaald worden. 
+
+Mijn verwachtingen naar het team: 
+
 
 
 [Anlysefase](https://github.com/Stefan-Espant/your-tribe-squad-page/wiki/Index#analyseren)
@@ -15,7 +18,6 @@ We hebben gedurende het project gewerkt met het planningboard om in kaart te bre
 
 Het FDND Team Canvas invullen.
 
-Begin met het individuele deel - Stel persoonlijke doelen op. Dit kan gaan om over kennis (je wilt iets leren), vaardigheden (je wilt iets kunnen) of houding/gedrag (je wilt iets doen). Geef jouw verwachtingen aan. Wil je 3x per week een standup? Wil je in de SAR werken? Wil je thuis werken? Waar ben jij bij gebaat.. In welke omstandigheid werk jij het prettigst?
 
 Bespreek in je team de individuele delen
 
