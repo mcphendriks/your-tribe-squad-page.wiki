@@ -4,3 +4,15 @@
 
 Squadpage, is een overzichtspagina voor Squad C. De webpagina is een carousel in een zonnestelsel-achtige layout. Iedere planeet is klikbaar en stuurt de gebruiker door naar zijn, het of haar visitekaartje. Wanneer de gebruiker over een planeet hovert, verschijnt de voor- en achternaam van de student.
 * Deze pagina is gebouwd door Team Testmilu (Team TEssa, STefan, MIchelle & LUuk).
+
+`Navigeer door de wiki!`
+ - [Analyseren](https://github.com/mcphendriks/Profile-card-Michelle/wiki/Analyseren)
+ - [Ontwerpen](https://github.com/mcphendriks/Profile-card-Michelle/wiki/Ontwerpen)
+ - [Bouwen](https://github.com/mcphendriks/Profile-card-Michelle/wiki/Bouwen)
+ - [Integreren](https://github.com/mcphendriks/Profile-card-Michelle/wiki/Integreren)
+ - [Testen](https://github.com/mcphendriks/Profile-card-Michelle/wiki/Testen)
+
+`Navigeer door repository!`
+- [Code HTML](https://github.com/mcphendriks/Profile-card-Michelle/blob/main/index.html)
+- [Code CSS](https://github.com/mcphendriks/Profile-card-Michelle/blob/main/styles/style.css)
+- [Issues](https://github.com/mcphendriks/Profile-card-Michelle/issues)
