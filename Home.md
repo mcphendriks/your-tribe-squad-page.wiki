@@ -15,4 +15,3 @@ Squadpage, is een overzichtspagina voor Squad C. De webpagina is een carousel in
 `Navigeer door repository!`
 - [Code HTML](https://github.com/mcphendriks/your-tribe-squad-page/blob/main/index.html)
 - [Code CSS](https://github.com/mcphendriks/your-tribe-squad-page/blob/main/styles/style.css)
-- [Issues](https://github.com/mcphendriks/Profile-card-Michelle/issues)
