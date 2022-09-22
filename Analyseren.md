@@ -6,9 +6,10 @@ Deze maakten we naar inspiratie van het college. Samen met Tessa, Michelle, nade
 
 <img width="500" alt="Screenshot 2022-09-21 at 12 06 56" src="https://user-images.githubusercontent.com/89298385/190491486-4b2df5cc-8500-47d9-a66c-2bb9bd4fb4c7.png">
 
+**Persoonlijke doelen: **
 Voor het opstellen van het canvas, heb ik persoonlijke doelen opgesteld. Met dit project hoop ik dat de logica achter het coderen beter kan begrijpen, zoal, in welke structuur het is opgebouwd, welke elementen worden bij elkaar toegevoegd zodat de transformatie goed verloopt. Daarnaast wil ik graag beter worden in timemanagement, doordat ik te optimistische ben, kan dit in de weg staan. Het leren niet blijven hangen in het visuele, perfectionisme, hierdoor kan het zijn dat mijn deadlines niet behaald worden. 
 
-Mijn verwachtingen naar het team: 
+**Mijn verwachtingen naar het team: **
 
 
 
