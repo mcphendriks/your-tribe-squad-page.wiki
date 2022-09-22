@@ -15,3 +15,4 @@ We hebben gedurende het project gewerkt met het planningboard om in kaart te bre
 
 ![planningboard-squadpage](https://user-images.githubusercontent.com/112861180/191468405-cc5243f8-bb53-407a-9541-1028b19cb68b.png)
 
+
