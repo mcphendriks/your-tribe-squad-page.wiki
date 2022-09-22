@@ -8,7 +8,7 @@ Squadpage, is een overzichtspagina voor Squad C. De webpagina is een carousel in
 `Navigeer door de wiki!`
  - [Analyseren](https://github.com/mcphendriks/your-tribe-squad-page/wiki/Analyseren)
  - [Ontwerpen](https://github.com/mcphendriks/your-tribe-squad-page/wiki/Ontwerpen)
- - [Bouwen](https://github.com/mcphendriks/Profile-card-Michelle/wiki/Bouwen)
+ - [Bouwen](https://github.com/mcphendriks/your-tribe-squad-page/wiki/Bouwen)
  - [Integreren](https://github.com/mcphendriks/Profile-card-Michelle/wiki/Integreren)
  - [Testen](https://github.com/mcphendriks/Profile-card-Michelle/wiki/Testen)
 
