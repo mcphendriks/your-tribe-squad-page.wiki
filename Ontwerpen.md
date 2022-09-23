@@ -25,6 +25,16 @@ gezamenlijk als team is er een selectie van de beste ideeën samengevoegd [Selec
 
 
 # Responsive design 
+De breakdown schets weergeeft de CSS code weer: 
+- De keyframe: De regel @keyframes specificeert de animatiecode. De animatie wordt gemaakt door geleidelijk van de ene set CSS-stijlen naar de andere te gaan.
+- Position: De .Position. zorgt ervoor dat de maand/zon positie specifiek wordt gebruikt bij een element
+- Display: Zorgt voor de controle van de layout
+
+**Breakdown Point**
+Bij 769 x 1024 krijgt mijn schermbreedte een andere layout te zien. 
+
+
+
 
 
 
