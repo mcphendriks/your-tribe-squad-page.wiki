@@ -8,7 +8,7 @@ De index.html .div. .id. weergeven met de waarde "oval". Het oval element zorgt 
 			`<div id="ovals" class="ovals"`
 
 
-In het css element heb ik linear-gardient toegevoegd, de onderstaande code zorgde ervoor dat de gardient overlag niet werd weergegeven op de afbeeldingen, maar in het midden van de carousel weergaf. 
+In het css element heb ik linear-gardient toegevoegd, de onderstaande code zorgde ervoor dat de gardient overlay niet werd weergegeven op de afbeeldingen, maar in het midden van de carousel weergaf. 
 
 ``.oval {
   `linear-gradient(to bottom, rgba(245, 246, 252, 0.52), rgba(117, 19, 93, 0.73)),`
