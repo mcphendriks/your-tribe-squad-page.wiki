@@ -9,6 +9,7 @@ Voordat we gingen ontwerpen had ons team unaniem besloten om in een ruimte-achti
 
 **Onderstaand heb ik schetsen geschets ter inspiratie voor de squatpage C**
 <img width="500" alt="Screenshot 2022-09-21 at 12 06 56" src="https://user-images.githubusercontent.com/106346778/191774023-6c8819d7-8155-405b-8771-792f289d0568.jpg">
+<br>
 In mijn 1e sketch heb ik 4 zwevende kaarten op elkaar getekend met een flip-animatie-effect. In de kaarten wordt veel CSS toegepast, verschillende kleuren, een licht satijnen tintje dat ze een gevoel van diepte en een ruimtelijke uitstraling geeft,
 
 
