@@ -27,8 +27,7 @@ In het css element heb ik linear-gardient toegevoegd, de onderstaande code zorgd
 **Optie 2:**
 
 Ten slot heb ik geprobeerd om de gardient
-``
-/* Gloed achter de mugshots */
+``Gloed achter de mugshots
 
 .bm-white {
   border-radius: 50%;
