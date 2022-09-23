@@ -13,6 +13,8 @@ Voor het opstellen van het canvas, heb ik persoonlijke doelen opgesteld. Met dit
 
 **Mijn verwachtingen naar het team:**
 <br>
+Mijn verwachtingen naar het team, is dat we dagelijks een stand-up doen. 
+Dat elk teamlid aangeeft wanneer hij of zij ergens tegenaan loopt.
 
 
 
