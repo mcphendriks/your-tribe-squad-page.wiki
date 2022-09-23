@@ -1,4 +1,4 @@
-Analyseren
+* Analyseren
 Voordat we gingen ontwerpen had ons team unaniem besloten om in een ruimte-achtig thema onze overzichtspagina. Om dit concept visueel te maken, stelde we een moodboard op binnen onze Miro pagina. Daarin kregen we allemaal een goed beeld van welke stijl we wilden uitstralen naar de gebruiker toe.
 
 
@@ -10,7 +10,7 @@ Voordat we gingen ontwerpen had ons team unaniem besloten om in een ruimte-achti
 **Onderstaand heb ik schetsen geschets ter inspiratie voor de squatpage C**
 <img width="500" alt="Screenshot 2022-09-21 at 12 06 56" src="https://user-images.githubusercontent.com/106346778/191774023-6c8819d7-8155-405b-8771-792f289d0568.jpg">
 <br>
-** Schets 1: In de 1e schets staat een maan in het midden met daarover heen alleerlei planten die om de maan rond draaien. Boven de maand staat de naam van de "squatpage" weergegeven.**
+*Schets 1: In de 1e schets staat een maan in het midden met daarover heen alleerlei planten die om de maan rond draaien. Boven de maand staat de naam van de "squatpage" weergegeven.
 ** Schets 2: In de 2e schets staan allemaal doorlopende kaartjes met de mugshots weergegeven erin.
 ** Schets 3: In de 3e schets staat 1 cirkels onder elkaar weergegevens, in elke cirkel staan de mugshots per team vermeld.
 ** Schets 4: In de 4e schets staat het alfabet van A tot G vermeld. Als je dit alfabet afgaat met de muis weergeeft de mugshots zich doormiddel van een pop-up.
