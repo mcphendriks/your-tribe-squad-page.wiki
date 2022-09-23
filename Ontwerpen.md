@@ -26,8 +26,7 @@ gezamenlijk als team is er een selectie van de beste ideeën samengevoegd [Selec
 
 # Responsive design 
 
-<img width="500" alt="Screenshot 2022-09-21 at 12 06 56" src="https://user-images.githubusercontent.com/106346778/191957225-0ed9df12-a503-40e9-bcc7-95990125c54a.jpg">
 
-![IMG_2616](https://user-images.githubusercontent.com/106346778/191957235-cf94f465-51b0-473c-8ad0-c0cdee292016.jpg)
-![IMG_2617](https://user-images.githubusercontent.com/106346778/191957238-2c16d096-91f8-4a04-8ac9-8f1b3233891a.jpg)
+
+<img width="500" alt="Screenshot 2022-09-21 at 12 06 56" src="https://user-images.githubusercontent.com/106346778/191957238-2c16d096-91f8-4a04-8ac9-8f1b3233891a.jpg">
 
