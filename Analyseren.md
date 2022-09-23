@@ -21,14 +21,7 @@ Dat elk teamlid aangeeft wanneer hij of zij ergens tegenaan loopt.
 [Anlysefase](https://github.com/Stefan-Espant/your-tribe-squad-page/wiki/Index#analyseren)
 
 We hebben gedurende het project gewerkt met het planningboard om in kaart te brengen welke taken er nog open stonden en wie wat op pakt.
-
-Het FDND Team Canvas invullen.
-
-
-Bespreek in je team de individuele delen
-
-Vul vervolgens als team de andere vlakken in - Mensen en rollen: Benoem de specifieke rollen en taken van elk teamlid. Bespreek het belang van deze verdeling. Stel de verdeling bij als blijkt dat het niet werkt. Team doelen: Zijn helder en specifiek. Zijn verdeeld in korte- en lange termijn doelen. Zijn meetbaar. Worden geprioriteerd. Waarden: Wat maakt ons gelukkig en tevreden? Wat maakt ons trots? Welke waarden kiezen wij? Kunnen wij onze waarden prioriteren? Check het resultaat! Voelen we ons er goed bij?
-
+Mijn rol binnen het team was "gespreksleider" en "tijdsbewaker". Deze rollen heb ik niet deels vervuld, omdat er geen ruimte was om deze taken uit te voeren. Als gespreksleider ben ik wel vaak begonnen om het gesprek te starten en zorgde ervoor dat het voor iedereen duidelijk wat we moesten doen. 
 
 
 ![planningboard-squadpage](https://user-images.githubusercontent.com/112861180/191468405-cc5243f8-bb53-407a-9541-1028b19cb68b.png)
