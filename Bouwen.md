@@ -4,8 +4,9 @@ Onderstaand staat de code beschreven die niet voor het visueel resultaat heeft g
 **Optie 1:**
 De index.html .div. .id. weergeven met de waarde "oval". Het oval element zorgt ervoor dat alle afbeeldingen van squat C worden weergegeven. 
 
-`<!-- Dit is het sterrenstelsel --`
-			`<div id="ovals" class="ovals"`
+```<!-- Dit is het sterrenstelsel --
+<div id="ovals" class="ovals"
+```
 
 
 In het css element heb ik linear-gardient toegevoegd, de onderstaande code zorgde ervoor dat de gardient overlay niet werd weergegeven op de afbeeldingen, maar in het midden van de carousel weergaf. Daarnaast heb ik ook geprobeerd om een ::after selector toe toe voegen
