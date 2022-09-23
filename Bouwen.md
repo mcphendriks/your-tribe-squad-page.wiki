@@ -29,7 +29,7 @@ In het css element heb ik linear-gardient toegevoegd, de onderstaande code zorgd
 
 Ten slot heb ik geprobeerd om de gardient
 
-``
+`
 Gloed achter de mugshots
 
 .bm-white {
@@ -37,7 +37,7 @@ Gloed achter de mugshots
   Background-image: linear-gradient(to bottom right, blue, red);
   opacity: 0.75;
 }
-``
+`
 
 
 
