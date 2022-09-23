@@ -12,14 +12,14 @@ In het css element heb ik linear-gardient toegevoegd, de onderstaande code zorgd
 
 
 ``.oval {
-  `Background-image: linear-gradient(to bottom right, blue, red);
-  `opacity: 0.75;
-  `margin: 5em auto;`
-  `width: 100%;`
-  `height: 100%;`
-  `display: flex;`
-  `justify-content: center;`
-  `align-items: center;`
+  Background-image: linear-gradient(to bottom right, blue, red);
+  opacity: 0.75;
+  margin: 5em auto;
+  width: 100%;
+  height: 100%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
 }
 ``
 
