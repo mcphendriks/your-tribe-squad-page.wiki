@@ -1,1 +1,1 @@
-i
+-> [integreren squatpage](https://github.com/Stefan-Espant/your-tribe-squad-page/wiki/Index#integreren)
