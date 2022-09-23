@@ -17,6 +17,6 @@ Voordat we gingen ontwerpen had ons team unaniem besloten om in een ruimte-achti
 
 <img width="500" alt="Screenshot 2022-09-21 at 12 06 56" src="https://user-images.githubusercontent.com/106346778/191774028-df669340-802e-4068-8bfd-b4109a8f268b.jpg">
 <br>
-* Schets 5: In de 5e schets heb ik een bubble game getekend. Als je op de bubble klikt komt de mugshot te voorschijn.
 
+* Schets 5: In de 5e schets heb ik een bubble game getekend. Als je op de bubble klikt komt de mugshot te voorschijn.
 * Schets 6: In de 6e schets staat een wereldkaart vermeld. Iedere squat heeft zijn eigen land op de kaart, doormiddel van een click op het desbetreffende land, komen de mugshots naar de voorgrond
