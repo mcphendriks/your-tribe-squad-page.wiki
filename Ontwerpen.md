@@ -8,6 +8,7 @@ Voordat we gingen ontwerpen had ons team unaniem besloten om in een ruimte-achti
 
 
 **Onderstaand heb ik schetsen geschets ter inspiratie voor de squatpage C**
+gezamenlijk als team is er een selectie van de beste ideeën samengevoegd [Selectie schetsen](https://github.com/Stefan-Espant/your-tribe-squad-page/wiki/Index#ontwerpen)
 <img width="500" alt="Screenshot 2022-09-21 at 12 06 56" src="https://user-images.githubusercontent.com/106346778/191774023-6c8819d7-8155-405b-8771-792f289d0568.jpg">
 <br>
 * Schets 1: In de 1e schets staat een maan in het midden met daarover heen alleerlei planten die om de maan rond draaien. Boven de maand staat de naam van de "squatpage" weergegeven.
