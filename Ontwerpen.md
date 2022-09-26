@@ -27,21 +27,56 @@ gezamenlijk als team is er een selectie van de beste ideeën samengevoegd [Selec
 # Responsive design 
 <br>
 Responsive design, wordt gebruikt om een ideale gebruikservaring te creëren op verschillende schermgroottes. 
-Onderstaand wordt een breakdownschets weergegeven voor een mobiel scherm (S) en een laptop scherm (L). Daarnaast wordt de media-query code uitgelegd.
+Onderstaand wordt een breakdownschets weergegeven voor een mobiel scherm (S) t/m laptop scherm (xL). Daarnaast wordt de media-query code uitgelegd, hiervoor heb ik standaard maten gebruiken.
 <br>
 
 _De breakdown schets weergeeft de CSS code weer:_
 - De keyframe: De regel @keyframes specificeert de animatiecode. De animatie wordt gemaakt door geleidelijk van de ene set CSS-stijlen naar de andere te gaan.
 - Position: De .Position. zorgt ervoor dat de maand/zon positie specifiek wordt gebruikt bij een element
-- Display: Zorgt voor de controle van de layout
+- Display: Zorgt voor de controle van de layout.
 
 **Breakdown Point**
 Bij 769 x 1024 krijgt mijn schermbreedte een andere layout te zien. 
 
+_**De media query is als volgt opgebouwd:**_
 
+iPhone X: 375 x 812
+Tablet: 768 x 1024
+Laptop: 1366 x 768
+High-res laptop or desktop: 1920 x 1080
 
+```
+Iphone X
+/* Portrait and Landscape */
+@media only screen 
+  and (min-device-width: 375px) 
+  and (max-device-width: 812px) 
+```
 
+```
+Tablet: 
+/* Portrait and Landscape */
+@media only screen 
+  and (min-device-width: 768px) 
+  and (max-device-width: 1024px) 
+```
 
+```
+Laptop: 
+/* Portrait and Landscape */
+@media only screen 
+  and (min-device-width: 1366px) 
+  and (max-device-width: 768px) 
+```
+
+```
+High-res: 
+/* Portrait and Landscape */
+@media only screen 
+  and (min-device-width: 1920px) 
+  and (max-device-width: 1080px) 
+```
+}
 
 <img width="500" alt="Screenshot 2022-09-21 at 12 06 56" src="https://user-images.githubusercontent.com/106346778/191957238-2c16d096-91f8-4a04-8ac9-8f1b3233891a.jpg">
 
