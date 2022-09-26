@@ -27,7 +27,7 @@ gezamenlijk als team is er een selectie van de beste ideeën samengevoegd [Selec
 # Responsive design 
 <br>
 Responsive design, wordt gebruikt om een ideale gebruikservaring te creëren op verschillende schermgroottes. 
-Onderstaand wordt een breakdownschets weergegeven voor een mobiel scherm (S) t/m laptop scherm (xL). Daarnaast wordt de media-query code uitgelegd, hiervoor heb ik standaard maten gebruiken. De media-query voor de squatpage is als volgt -> (zie root in style.css) [Media query Squatpage](https://github.com/Stefan-Espant/your-tribe-squad-page/blob/main/styles/style.css)
+Onderstaand wordt een breakdownschets weergegeven voor een mobiel scherm (S) t/m laptop scherm (xL). Daarnaast wordt de media-query code uitgelegd, hiervoor heb ik standaard maten gebruiken. De media-query voor de squatpage is als volgt -> [Media-query](https://github.com/Stefan-Espant/your-tribe-squad-page/blob/main/styles/style.css)
 <br>
 
 _De breakdown schets weergeeft de CSS code weer:_
