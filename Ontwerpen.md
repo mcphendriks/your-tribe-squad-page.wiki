@@ -28,8 +28,9 @@ gezamenlijk als team is er een selectie van de beste ideeën samengevoegd [Selec
 <br>
 Responsive design, wordt gebruikt om een ideale gebruikservaring te creëren op verschillende schermgroottes. 
 Onderstaand wordt een breakdownschets weergegeven voor een mobiel scherm (S) en een laptop scherm (L). Daarnaast wordt de media-query code uitgelegd.
+<br>
 
-De breakdown schets weergeeft de CSS code weer: 
+_De breakdown schets weergeeft de CSS code weer:_
 - De keyframe: De regel @keyframes specificeert de animatiecode. De animatie wordt gemaakt door geleidelijk van de ene set CSS-stijlen naar de andere te gaan.
 - Position: De .Position. zorgt ervoor dat de maand/zon positie specifiek wordt gebruikt bij een element
 - Display: Zorgt voor de controle van de layout
