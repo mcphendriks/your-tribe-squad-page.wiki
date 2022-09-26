@@ -36,14 +36,9 @@ _De breakdown schets weergeeft de CSS code weer:_
 - Display: Zorgt voor de controle van de layout.
 
 **Breakdown Point**
-Bij 769 x 1024 krijgt mijn schermbreedte een andere layout te zien. 
+Bij het 1e breakdown point (768 x 1024) krijgt mijn schermbreedte een andere layout te zien. 
 
 _**De media query is als volgt opgebouwd:**_
-
-iPhone X: 375 x 812
-Tablet: 768 x 1024
-Laptop: 1366 x 768
-High-res laptop or desktop: 1920 x 1080
 
 ```
 Iphone X
